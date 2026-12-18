@@ -1,0 +1,1 @@
+import"./main-DYwqgOU6.js";import{t as e}from"./session-animations-j35zVdep.js";document.addEventListener(`DOMContentLoaded`,function(){let t=new e({type:`simple`});t.init(),window.addEventListener(`beforeunload`,()=>t.destroy())});
