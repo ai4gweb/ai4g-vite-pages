@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; object-src 'none'; base-uri 'self'">
   <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; object-src 'none'; base-uri 'self'">
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -23,151 +23,6 @@
   <meta name="twitter:description" content="Откройте возможности нейросервиса Ai4G для саморазвития и эффективного управления эмоциями с помощью передовых технологий искусственного интеллекта" />
   <meta name="twitter:image" content="https://ai4g.ru/img/og-ai4g.jpg" />
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [{
-          "@type": "Organization",
-          "@id": "https://ai4g.ru/#organization",
-          "name": "Ai4G",
-          "url": "https://ai4g.ru",
-          "logo": "https://ai4g.ru/img/logo-Ai4G.svg",
-          "email": "info@ai4g.ru",
-          "sameAs": [
-            "https://t.me/pattern4g",
-            "https://t.me/life_watch",
-            "https://dzen.ru/id/69a4645f98270d7758a9773b"
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://ai4g.ru/#website",
-          "name": "Ai4G",
-          "url": "https://ai4g.ru",
-          "publisher": {
-            "@id": "https://ai4g.ru/#organization"
-          },
-          "inLanguage": "ru-RU"
-        }
-      ]
-    }
-  </script>
-
-  
-  <meta name="yandex-verification" content="56588e64b3a3d750" />
-  <meta name="google-site-verification" content="2dEhIJy5sITvZbCzDAbwbr8MTuwwzLfw4WLOpiHI1aI" />
-  
-  <link rel="stylesheet" href="/ai4g-vite-pages/js/vendor/normalize-8.0.1.min.css" />
-  <link rel="stylesheet" href="/ai4g-vite-pages/js/vendor/jquery.fancybox-3.5.7.min.css" />
-  <link rel="icon" href="/ai4g-vite-pages/img/favicon.ico" sizes="any" />
-  <link rel="icon" href="/ai4g-vite-pages/img/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="/ai4g-vite-pages/img/favicon-120.png" type="image/png" sizes="120x120" />
-  <link rel="apple-touch-icon" href="/ai4g-vite-pages/img/apple-touch-icon.png" />
-
-  <!-- Facebook Pixel удалён 19.10.2026, код и инструкция: DOC/project/REMOVED_FACEBOOK_PIXEL__ai4g-vite.md -->
-
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    if (location.origin === "https://ai4g.ru" && !window.ai4gMetrikaInitialized) {
-      window.ai4gMetrikaInitialized = true;
-
-      (function (m, e, t, r, i, k, a) {
-        m[i] = m[i] || function () {
-          (m[i].a = m[i].a || []).push(arguments)
-        };
-        m[i].l = 1 * new Date();
-        for (var j = 0; j < document.scripts.length; j++) {
-          if (document.scripts[j].src === r) {
-            return;
-          }
-        }
-        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
-      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
-
-      function getSafeAttribution(search) {
-        var safeUtmKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "utm_id"];
-        var sourceParams = new URLSearchParams(search);
-        var safeUtmParams = new URLSearchParams();
-        var safeUtmValuePattern = /^[a-z0-9][a-z0-9._-]{0,79}$/i;
-        var sensitiveUtmPatterns = [
-          /[\w.+-]+@[\w.-]+\.[A-Z]{2,}/i,
-          /\b(?:bearer|token|access[_ -]?token|api[_ -]?key|password|passwd|secret)\b/i,
-          /\b(?:order|client|customer|user|account)[_-]?(?:id|number|no)[_-]?[a-z0-9-]+\b/i,
-          /^eyJ[\w-]{8,}\.eyJ[\w-]{8,}/,
-          /^[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}$/i
-        ];
-
-        safeUtmKeys.forEach(function (key) {
-          var values = sourceParams.getAll(key);
-          if (values.length !== 1) return;
-
-          var value = values[0].normalize("NFKC").trim();
-          if ((key === "utm_campaign" || key === "utm_id") && /^[0-9]{1,9}$/.test(value)) {
-            safeUtmParams.set(key, value);
-            return;
-          }
-          var digits = value.replace(/\D/g, "");
-          var compactValue = value.replace(/[ ._-]/g, "");
-          var looksLikeOpaqueId = compactValue.length >= 24 && /[a-z]/i.test(compactValue) && (
-            /\d/.test(compactValue) || compactValue.length >= 32
-          );
-
-          if (
-            !safeUtmValuePattern.test(value) ||
-            /^\d+$/.test(value) ||
-            digits.length >= 7 ||
-            looksLikeOpaqueId ||
-            sensitiveUtmPatterns.some(function (pattern) { return pattern.test(value); })
-          ) return;
-
-          safeUtmParams.set(key, value);
-        });
-
-        return safeUtmParams.toString();
-      }
-
-      var safePageUrl = new URL(
-        document.querySelector('link[rel="canonical"]')?.href || "/",
-        location.origin
-      );
-      safePageUrl.search = getSafeAttribution(location.search);
-      safePageUrl.hash = "";
-      var safeReferrerUrl = "";
-      try {
-        var parsedReferrer = new URL(document.referrer);
-        if (parsedReferrer.protocol === "http:" || parsedReferrer.protocol === "https:") {
-          var isKnownStaticRoute = /^\/(?:[a-z0-9-]+\.html|technics\/[a-z0-9-]+\.html|(?:pattern-test|mbi-test|login)\/?)?$/i.test(parsedReferrer.pathname);
-          safeReferrerUrl = parsedReferrer.origin + (
-            parsedReferrer.origin === location.origin && isKnownStaticRoute ? parsedReferrer.pathname : "/"
-          );
-        }
-      } catch {
-        safeReferrerUrl = "";
-      }
-
-      ym(99571887, 'init', {
-        webvisor: true,
-        clickmap: true,
-        referrer: safeReferrerUrl,
-        url: safePageUrl.href,
-        accurateTrackBounce: true,
-        trackLinks: true
-      });
-    }
-  </script>
-  <!-- /Yandex.Metrika counter -->
-
-
-
-  <script type="module" crossorigin src="/ai4g-vite-pages/js/main-DYwqgOU6.js"></script>
-  <link rel="stylesheet" crossorigin href="/ai4g-vite-pages/js/main-pBbL8QKo.css">
-</head>
-
-
-
-
-
-<body>
   
   
 
@@ -778,7 +633,7 @@
 
           <div class="partners__item pi-1">
             <div class="partners__item-img">
-              <img src="/img/partners/partners01.png" alt="Логотип Новые Технологии" loading="lazy" />
+              <img src="/ai4g-vite-pages/img/partners/partners01.png" alt="Логотип Новые Технологии" loading="lazy" />
             </div>
             <div class="partners__item-title">Новые Технологии</div>
             <div class="partners__item-text">
@@ -788,7 +643,7 @@
 
           <div class="partners__item pi-2">
             <div class="partners__item-img">
-              <img src="/img/partners/partners01.png" alt="Логотип SkillGrow" loading="lazy" />
+              <img src="/ai4g-vite-pages/img/partners/partners01.png" alt="Логотип SkillGrow" loading="lazy" />
             </div>
             <div class="partners__item-title">SkillGrow</div>
             <div class="partners__item-text">
@@ -798,7 +653,7 @@
 
           <div class="partners__item pi-3">
             <div class="partners__item-img">
-              <img src="/img/partners/partners01.png" alt="Логотип Институт модернизации HR" loading="lazy" />
+              <img src="/ai4g-vite-pages/img/partners/partners01.png" alt="Логотип Институт модернизации HR" loading="lazy" />
             </div>
             <div class="partners__item-title">Институт модернизации</div>
             <div class="partners__item-text">
@@ -810,12 +665,12 @@
       </div>
       <div class="partners__footer">
         <div class="partners__footer-left">
-          <img src="/img/choice-bg-1.svg" alt="bg" loading="lazy" />
+          <img src="/ai4g-vite-pages/img/choice-bg-1.svg" alt="bg" loading="lazy" />
         </div>
         <div class="partners__footer-centr">Открываем новые горизонты — вместе с партнёрами!</div>
 
         <div class="partners__footer-right">
-          <img src="/img/choice-bg-2.svg" alt="bg" loading="lazy" />
+          <img src="/ai4g-vite-pages/img/choice-bg-2.svg" alt="bg" loading="lazy" />
         </div>
       </div>
     </section> -->
@@ -1210,7 +1065,7 @@
               </svg>
               <span>+7 985 200-04-34</span>
             </a>
-            <a href="https://ai4g.ru/login" target="_blank" rel="noopener noreferrer" class="footer__contact">
+            <a href="/ai4g-vite-pages/login" target="_blank" rel="noopener noreferrer" class="footer__contact">
               <svg class="footer__icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
                 <circle cx="8" cy="5" r="2.5" />
                 <path d="M2.5 14a5.5 5.5 0 0 1 11 0" />
